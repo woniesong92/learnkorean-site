@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; img-src &#x27;self&#x27; data: blob:; style-src &#x27;unsafe-inline&#x27;; script-src &#x27;unsafe-inline&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<meta name="referrer" content="no-referrer">
+<title>How good is your Korean, really? · Korean Vocab</title>
+<meta name="description" content="A 2-minute check of the formal and news Korean words heritage speakers miss most: 18 words, six topics. Runs entirely in your browser.">
+<link rel="canonical" href="https://woniesong92.github.io/learnkorean-site/check/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=&#x27;http://www.w3.org/2000/svg&#x27;%20viewBox=&#x27;0%200%201024%201024&#x27;%20width=&#x27;1024&#x27;%20height=&#x27;1024&#x27;%3E%20%3Crect%20width=&#x27;1024&#x27;%20height=&#x27;1024&#x27;%20fill=&#x27;%23FFFFFF&#x27;/%3E%20%3Cpath%20d=&#x27;M226%20560%20L842%20528%20L800%20772%20L184%20804%20Z&#x27;%20fill=&#x27;%23FFE14A&#x27;/%3E%20%3Cpath%20transform=&#x27;translate(242.6%20715.4)%20scale(0.56%20-0.56)&#x27;%20fill=&#x27;%230A0A0A&#x27;%20d=&#x27;M618%20843H779V166H618ZM735%20600H896V469H735ZM66%20441H147Q252%20441%20324.5%20443.0Q397%20445%20452.0%20451.0Q507%20457%20559%20468L574%20342Q521%20330%20463.5%20323.5Q406%20317%20330.5%20314.5Q255%20312%20147%20312H66ZM66%20773H489V645H227V373H66ZM163%2047H808V-81H163ZM163%20239H325V-20H163Z&#x27;/%3E%20%3C/svg%3E">
+<meta property="og:site_name" content="Korean Vocab">
+<meta property="og:type" content="website">
+<meta property="og:title" content="How good is your Korean, really?">
+<meta property="og:description" content="A 2-minute check of the formal and news Korean words heritage speakers miss most: 18 words, six topics. Runs entirely in your browser.">
+<meta property="og:url" content="https://woniesong92.github.io/learnkorean-site/check/">
+<meta property="og:image" content="https://woniesong92.github.io/learnkorean-site/stories/img/ep-sci-014.png">
+<meta property="og:image:width" content="720">
+<meta property="og:image:height" content="440">
+<meta property="og:image:alt" content="On the left, Mom holds a magnifying glass over a document with a question mark above it; on the right, a yellow-topped box with a big check mark shows a claim that passed.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How good is your Korean, really?">
+<meta name="twitter:description" content="A 2-minute check of the formal and news Korean words heritage speakers miss most: 18 words, six topics. Runs entirely in your browser.">
+<meta name="twitter:image" content="https://woniesong92.github.io/learnkorean-site/stories/img/ep-sci-014.png">
+<meta name="twitter:image:alt" content="On the left, Mom holds a magnifying glass over a document with a question mark above it; on the right, a yellow-topped box with a big check mark shows a claim that passed.">
+<style>
+:root {
+  --ink: #0a0a0a; --marker: #ffe14a; --signal: #2450ff; --signal-dark: #1637c9; --miss: #d92d20;
+  --chip: #f0f0f0; --subtle: #5c5c5c; --hair: #e2e2e2;
+  --sans: -apple-system, BlinkMacSystemFont, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", sans-serif;
+  --serif: ui-serif, "New York", Georgia, "Times New Roman", serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; font: 17px/1.6 var(--sans); color: var(--ink); background: #fff; }
+.wrap { max-width: 42rem; margin: 0 auto; padding: 0 max(1.25rem, env(safe-area-inset-right)) 2.5rem max(1.25rem, env(safe-area-inset-left)); }
+.wide .wrap { max-width: 64rem; }
+a { color: var(--signal); text-underline-offset: .15em; }
+a:hover { color: var(--signal-dark); }
+:focus-visible { outline: 3px solid var(--signal); outline-offset: 3px; border-radius: 4px; }
+mark { background: var(--marker); color: var(--ink); padding: 0 .15em; }
+[lang="ko"] { word-break: keep-all; }
+h1, h2, h3 { line-height: 1.2; text-wrap: balance; }
+h2 { font-size: 1.35rem; font-weight: 900; margin: 2.5rem 0 .5rem; }
+.skip { position: absolute; left: -999px; top: .5rem; background: #fff; padding: .5rem .75rem; z-index: 1; }
+.skip:focus { left: .5rem; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem 1rem; padding: 1rem 0; margin-bottom: 1.5rem; border-bottom: 1px solid var(--hair); }
+.brand { font-weight: 900; font-size: 1.1rem; color: var(--ink); text-decoration: none; }
+.brand:hover { color: var(--ink); }
+.top nav { display: flex; gap: 1.1rem; font-weight: 600; font-size: .95rem; }
+.top nav a { color: var(--ink); text-decoration: none; padding: .35rem 0; }
+.top nav a:hover, .top nav a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; }
+.kicker { margin: 0 0 .4rem; font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--subtle); }
+.lead { font-size: 1.15rem; }
+.note { color: var(--subtle); font-size: .95rem; }
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 3.2rem; padding: .75rem 1.4rem; border: 0; border-radius: 16px; background: var(--signal); color: #fff; font: 700 1.05rem/1.3 var(--sans); text-align: center; text-decoration: none; cursor: pointer; }
+.button:hover { background: var(--signal-dark); color: #fff; }
+.button.plain { background: #fff; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
+.button.plain:hover { background: var(--chip); color: var(--ink); }
+.button:active { transform: scale(.97); }
+.soon { display: inline-block; margin: 0; padding: .7rem 1.2rem; border-radius: 16px; background: var(--chip); font-weight: 700; }
+.cta { margin: 2.5rem 0 0; padding: 1.4rem 1.25rem; border: 2px solid var(--ink); border-radius: 20px; }
+.cta h2 { margin: 0 0 .9rem; font-size: 1.25rem; }
+.cta p { margin: .9rem 0 0; }
+.cta .soon { margin: 0; }
+.grid { list-style: none; margin: 1.25rem 0; padding: 0; display: grid; gap: 1.5rem 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9rem), 1fr)); }
+.tile { display: block; color: var(--ink); text-decoration: none; }
+.tile:hover { color: var(--ink); }
+.tile img { display: block; width: 100%; height: auto; border: 1px solid var(--hair); border-radius: 12px; background: #fff; }
+.tile .w { display: inline-block; margin-top: .55rem; padding: 0 .2em; background: var(--marker); font-size: 1.3rem; font-weight: 900; line-height: 1.35; }
+.tile .g { display: block; margin-top: .2rem; color: var(--subtle); font-size: .92rem; line-height: 1.35; }
+.tile:hover .w { text-decoration: underline; text-decoration-thickness: 2px; }
+footer.site { margin-top: 3.5rem; padding-top: 1rem; border-top: 1px solid var(--hair); color: var(--subtle); font-size: .9rem; display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+footer.site a { color: var(--subtle); }
+@media (min-width: 40rem) { body { font-size: 18px; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .button:active { transform: none; }
+}
+
+section[hidden] { display: none; }
+#quiz { overflow-x: clip; margin: 0 -8px; padding: 0 8px; }
+#intro h1, #result h1 { margin: .25rem 0 1rem; font-size: clamp(2.1rem, 9vw, 3rem); font-weight: 900; }
+.topics { color: var(--subtle); font-size: .95rem; }
+.qhead { display: flex; align-items: center; gap: .9rem; margin-bottom: 1.5rem; font-size: .9rem; font-weight: 600; color: var(--subtle); }
+.track { flex: 1; height: 6px; border-radius: 3px; background: var(--chip); overflow: hidden; }
+.track span { display: block; height: 100%; width: 0; background: var(--ink); transition: width .3s ease-out; }
+.qcard.enter { animation: enter .28s ease-out; }
+@keyframes enter { from { opacity: 0; transform: translateX(24px); } to { opacity: 1; transform: none; } }
+.qtopic { margin: 0; }
+.qword { margin: .5rem 0 .25rem; font-size: clamp(2.6rem, 14vw, 3.75rem); font-weight: 900; line-height: 1.2; }
+.qword:focus { outline: none; }
+.qword:focus-visible mark { outline: 3px solid var(--signal); outline-offset: 3px; }
+.qword mark { padding: 0 .18em; }
+.prompt { margin: 0 0 1rem; color: var(--subtle); }
+.options { display: grid; gap: .6rem; }
+.opt, .idk { display: flex; align-items: center; justify-content: space-between; gap: .75rem; width: 100%; min-height: 3.5rem; padding: .7rem 1rem; border-radius: 16px; font: 600 1.05rem/1.35 var(--sans); text-align: left; cursor: pointer; transition: background-color .2s ease-out, color .2s ease-out, border-color .2s ease-out, transform .1s ease-out; }
+.opt { border: 1.5px solid var(--hair); background: #fff; color: var(--ink); }
+.idk { justify-content: center; margin-top: .9rem; border: 0; background: var(--chip); color: var(--ink); }
+.opt:active, .idk:active { transform: scale(.97); }
+@media (hover: hover) { .opt:not(:disabled):hover { border-color: var(--ink); } .idk:not(:disabled):hover { background: var(--hair); } }
+.opt:disabled, .idk:disabled { cursor: default; }
+.opt.right { background: var(--signal); border-color: var(--signal); color: #fff; }
+.opt.wrong { background: var(--miss); border-color: var(--miss); color: #fff; animation: shake .35s ease-out; }
+.opt.dim { background: var(--chip); border-color: var(--chip); color: var(--subtle); }
+.idk:disabled { color: var(--subtle); }
+.opt .icon { font-weight: 900; }
+@keyframes shake { 20% { transform: translateX(-6px); } 40% { transform: translateX(6px); } 60% { transform: translateX(-3px); } 80% { transform: translateX(3px); } }
+.feedback { min-height: 3.2em; margin: 1rem 0 0; font-weight: 600; }
+.feedback.right { color: var(--signal); }
+.feedback.wrong { color: var(--miss); }
+.verdict { font-size: 1.15rem; }
+.estimate { margin: 1.5rem 0 .25rem; font-size: 1.3rem; font-weight: 700; line-height: 1.4; }
+.estimate b { background: var(--marker); padding: 0 .15em; }
+.bars { list-style: none; margin: 1rem 0; padding: 0; display: grid; gap: .8rem; }
+.bars li { display: grid; grid-template-columns: 1fr auto; gap: .3rem .75rem; }
+.bars .n { color: var(--subtle); font-variant-numeric: tabular-nums; }
+.bars .bar { grid-column: 1 / -1; height: 12px; border-radius: 6px; background: var(--chip); overflow: hidden; }
+.bars .bar span { display: block; height: 100%; background: var(--signal); }
+.missed { list-style: none; margin: 1rem 0; padding: 0; display: grid; gap: .9rem; }
+.missed li { padding: 1rem 1.1rem; border-radius: 16px; background: var(--chip); }
+.missed .w { display: inline-block; padding: 0 .18em; background: var(--marker); font-size: 1.5rem; font-weight: 900; line-height: 1.3; }
+.missed .m { margin: .35rem 0 .2rem; font-weight: 600; }
+.missed .p { margin: 0; color: var(--subtle); font-family: var(--serif); font-style: italic; font-size: 1.05rem; }
+.missed .p [lang="ko"] { font-family: var(--sans); font-style: normal; }
+.cardimg { display: block; width: 100%; height: auto; margin: 1rem 0; border: 1px solid var(--hair); border-radius: 12px; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.status { min-height: 1.6em; color: var(--subtle); }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="top">
+<a class="brand" href="../">Korean <mark>Vocab</mark></a>
+<nav aria-label="Site"><a href="../stories/">Stories</a> <a href="../check/" aria-current="page">The 2-minute check</a></nav>
+</header>
+<main id="main">
+<noscript><p class="note">The check needs JavaScript. It runs entirely in your browser, and nothing is sent anywhere.</p></noscript>
+<section id="intro" aria-labelledby="intro-title">
+<p class="kicker">The 2-minute check</p>
+<h1 id="intro-title">How good is your Korean, <mark>really?</mark></h1>
+<p class="lead">You speak it at home. But do you know the words on the evening news? Here are 18 of them, three from each of six topics, from fairly common to properly hard.</p>
+<p>Pick the meaning, or tap <b>I don't know</b>. Guessing only flatters the result, and nobody's watching.</p>
+<p class="topics">Politics &amp; law · Economy · Feelings &amp; people · Work &amp; daily life · Health &amp; science · Culture &amp; ideas</p>
+<button class="button" id="start" type="button">Start the check</button>
+<p class="note">It runs entirely in your browser. Nothing is sent or saved.</p>
+</section>
+<section id="quiz" hidden aria-label="The check">
+<div class="qhead"><span class="track" aria-hidden="true"><span id="q-bar"></span></span><span id="q-count"></span></div>
+<div class="qcard" id="q-card">
+<p class="kicker qtopic" id="q-topic"></p>
+<h2 class="qword" id="q-head" tabindex="-1"><mark id="q-word" lang="ko"></mark></h2>
+<p class="prompt">What does it mean?</p>
+<div class="options" id="options"></div>
+<button class="idk" id="idk" type="button">I don't know</button>
+<p class="feedback" id="feedback" aria-live="polite"></p>
+</div>
+</section>
+<section id="result" hidden aria-labelledby="r-head">
+<p class="kicker">Your result</p>
+<h1 id="r-head" tabindex="-1">You knew <mark id="r-known"></mark>.</h1>
+<p class="verdict" id="r-verdict"></p>
+<p class="estimate">Of the 500 words in Korean Vocab, you probably know about <b id="r-percent"></b>.</p>
+<p class="note">An estimate from 18 answers: your share right in each topic, weighted by how many of the 500 words are in it, rounded to the nearest 5%. Give or take.</p>
+<h2>By topic</h2>
+<ul class="bars" id="r-bars"></ul>
+<p id="r-summary"></p>
+<h2 id="r-missed-title"></h2>
+<p id="r-missed-none" hidden>Not one. Either you read the papers, or you're a very lucky guesser.</p>
+<ul class="missed" id="r-missed"></ul>
+<h2>Share the result</h2>
+<canvas class="cardimg" id="card" width="1200" height="630" role="img" aria-label="Share card"></canvas>
+<div class="actions">
+<button class="button" id="share" type="button">Share your result</button>
+<button class="button plain" id="again" type="button">Try it again</button>
+</div>
+<p class="status" id="share-status" aria-live="polite"></p>
+<section class="cta" aria-labelledby="cta-title">
+<h2 id="cta-title">Korean Vocab teaches all 500, one short story at a time.</h2>
+<p class="soon">Coming soon to the App Store</p>
+<p><a href="../stories/">Read 50 of the stories free</a></p>
+</section>
+</section>
+</main>
+<footer class="site">
+<a href="../support.html">Support</a>
+<a href="../privacy.html">Privacy</a>
+<span>No tracking, no cookies. Made by Honeyjam Studios LLC.</span>
+</footer>
+</div>
+<script type="application/json" id="check-data">
+{
+ "questions": [
+  {
+   "id": "pol-010",
+   "lemma": "피의자",
+   "topic": "politics",
+   "rank": 5500,
+   "answer": "suspect",
+   "answerInFull": "suspect (under investigation)",
+   "distractors": [
+    "victim",
+    "witness",
+    "defense attorney"
+   ],
+   "punchline": "용의자 → 피의자 → 피고인: the 피의자 is the one in the interrogation room."
+  },
+  {
+   "id": "pol-018",
+   "lemma": "개표",
+   "topic": "politics",
+   "rank": 8000,
+   "answer": "vote counting",
+   "answerInFull": "vote counting",
+   "distractors": [
+    "voter registration",
+    "campaign rally",
+    "exit poll"
+   ],
+   "punchline": "Opening (개) the ballots (표): the night the boxes open and the guessing stops."
+  },
+  {
+   "id": "pol2-050",
+   "lemma": "파병",
+   "topic": "politics",
+   "rank": 9500,
+   "answer": "dispatching troops abroad",
+   "answerInFull": "dispatching troops abroad",
+   "distractors": [
+    "troop withdrawal",
+    "ceasefire",
+    "conscription"
+   ],
+   "punchline": "Soldiers sent out: same 파 as the foreign correspondent."
+  },
+  {
+   "id": "eco2-045",
+   "lemma": "매매",
+   "topic": "economy",
+   "rank": 5000,
+   "answer": "buying and selling",
+   "answerInFull": "buying and selling; sale",
+   "distractors": [
+    "long-term lease",
+    "monthly rent",
+    "property appraisal"
+   ],
+   "punchline": "Two 매s, two hands: one buys, one sells, the apartment changes owners."
+  },
+  {
+   "id": "eco2-001",
+   "lemma": "긴축",
+   "topic": "economy",
+   "rank": 7000,
+   "answer": "tightening",
+   "answerInFull": "tightening; austerity",
+   "distractors": [
+    "economic stimulus",
+    "tax exemption",
+    "overheating"
+   ],
+   "punchline": "A whole country pulling its belt in a notch."
+  },
+  {
+   "id": "eco2-051",
+   "lemma": "비정규직",
+   "topic": "economy",
+   "rank": 9000,
+   "answer": "non-regular  worker",
+   "answerInFull": "non-regular (contract) worker",
+   "distractors": [
+    "permanent employee",
+    "executive",
+    "union leader"
+   ],
+   "punchline": "Same desk, different lanyard, different future."
+  },
+  {
+   "id": "emo-022",
+   "lemma": "공감대",
+   "topic": "emotions",
+   "rank": 9000,
+   "answer": "common ground",
+   "answerInFull": "common ground; shared understanding",
+   "distractors": [
+    "generation gap",
+    "point of conflict",
+    "first impression"
+   ],
+   "punchline": "공감 'feeling together' + 대 'zone': the strip of ground you both stand on."
+  },
+  {
+   "id": "emo2-017",
+   "lemma": "대견하다",
+   "topic": "emotions",
+   "rank": 11000,
+   "answer": "proud of  growth",
+   "answerInFull": "proud of (a younger person's) growth",
+   "distractors": [
+    "annoyed at a child's mischief",
+    "worried about a child's future",
+    "ashamed of a child's behavior"
+   ],
+   "punchline": "기특 praises the deed; 대견 notices how tall the child has grown."
+  },
+  {
+   "id": "emo2-033",
+   "lemma": "줏대",
+   "topic": "emotions",
+   "rank": 13000,
+   "answer": "backbone",
+   "answerInFull": "backbone; firm convictions of one's own",
+   "distractors": [
+    "sense of humor",
+    "good manners",
+    "physical stamina"
+   ],
+   "punchline": "A spine of your own, so the last voice doesn't steer you."
+  },
+  {
+   "id": "life-019",
+   "lemma": "직책",
+   "topic": "life",
+   "rank": 7000,
+   "answer": "position",
+   "answerInFull": "position; job title",
+   "distractors": [
+    "deadline",
+    "allowance",
+    "aptitude"
+   ],
+   "punchline": "직급 is how high you are on the ladder; 직책 is the load you carry up there."
+  },
+  {
+   "id": "life2-032",
+   "lemma": "원산지",
+   "topic": "life",
+   "rank": 8000,
+   "answer": "country or place of origin",
+   "answerInFull": "country or place of origin (goods)",
+   "distractors": [
+    "expiration date",
+    "ingredient list",
+    "brand name"
+   ],
+   "punchline": "Where it was born, printed right next to the price."
+  },
+  {
+   "id": "life2-023",
+   "lemma": "적임자",
+   "topic": "life",
+   "rank": 11000,
+   "answer": "the right person for the job",
+   "answerInFull": "the right person for the job",
+   "distractors": [
+    "newcomer",
+    "scapegoat",
+    "outsider"
+   ],
+   "punchline": "The key that fits the lock, in human form."
+  },
+  {
+   "id": "sci-013",
+   "lemma": "가설",
+   "topic": "science",
+   "rank": 7000,
+   "answer": "hypothesis",
+   "answerInFull": "hypothesis",
+   "distractors": [
+    "conclusion",
+    "sample",
+    "experiment"
+   ],
+   "punchline": "A provisional theory, worn like a mask until the proof comes in."
+  },
+  {
+   "id": "sci2-010",
+   "lemma": "호전",
+   "topic": "science",
+   "rank": 8500,
+   "answer": "improvement",
+   "answerInFull": "improvement (in condition)",
+   "distractors": [
+    "deterioration",
+    "relapse",
+    "misdiagnosis"
+   ],
+   "punchline": "호전 is the good turn; 악화 is the bad change."
+  },
+  {
+   "id": "sci2-027",
+   "lemma": "암호화",
+   "topic": "science",
+   "rank": 10000,
+   "answer": "encryption",
+   "answerInFull": "encryption",
+   "distractors": [
+    "data backup",
+    "file compression",
+    "software update"
+   ],
+   "punchline": "Turning your message into a hidden sign only the right key can read."
+  },
+  {
+   "id": "cul2-027",
+   "lemma": "신앙",
+   "topic": "culture",
+   "rank": 7000,
+   "answer": "religious faith",
+   "answerInFull": "religious faith",
+   "distractors": [
+    "superstition",
+    "doubt",
+    "philosophy"
+   ],
+   "punchline": "Grandma's rosary is 신앙; skipping seaweed soup before exams is 미신."
+  },
+  {
+   "id": "cul-016",
+   "lemma": "주입식",
+   "topic": "culture",
+   "rank": 9000,
+   "answer": "rote, cram-style",
+   "answerInFull": "rote, cram-style (teaching)",
+   "distractors": [
+    "discussion-based",
+    "hands-on",
+    "self-directed"
+   ],
+   "punchline": "Knowledge poured into a head through a funnel, like gas into a tank."
+  },
+  {
+   "id": "cul2-015",
+   "lemma": "중퇴",
+   "topic": "culture",
+   "rank": 10500,
+   "answer": "dropping out",
+   "answerInFull": "dropping out (of school)",
+   "distractors": [
+    "leave of absence",
+    "graduation",
+    "school transfer"
+   ],
+   "punchline": "Not paused, not just quit: the record that says 'stopped halfway.'"
+  }
+ ],
+ "topics": [
+  {
+   "key": "politics",
+   "label": "Politics & law",
+   "words": 80
+  },
+  {
+   "key": "economy",
+   "label": "Economy",
+   "words": 95
+  },
+  {
+   "key": "emotions",
+   "label": "Feelings & people",
+   "words": 100
+  },
+  {
+   "key": "life",
+   "label": "Work & daily life",
+   "words": 100
+  },
+  {
+   "key": "science",
+   "label": "Health & science",
+   "words": 75
+  },
+  {
+   "key": "culture",
+   "label": "Culture & ideas",
+   "words": 50
+  }
+ ],
+ "url": "https://woniesong92.github.io/learnkorean-site/check/",
+ "address": "woniesong92.github.io/learnkorean-site/check"
+}
+</script>
+<script>
+"use strict";
+// Everything below runs in the browser. Nothing is sent or stored anywhere.
+var Check = (function () {
+  // Fisher-Yates on a copy.
+  function shuffle(list, random) {
+    random = random || Math.random;
+    var a = list.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+
+  // answers: question id -> "right" | "wrong" | "idk". Anything but "right" counts as not known.
+  function score(questions, answers, topics) {
+    var perTopic = topics.map(function (t) {
+      var qs = questions.filter(function (q) { return q.topic === t.key; });
+      var right = qs.filter(function (q) { return answers[q.id] === "right"; }).length;
+      return { key: t.key, label: t.label, words: t.words, right: right, total: qs.length,
+               share: qs.length ? right / qs.length : 0 };
+    });
+    var known = perTopic.reduce(function (s, t) { return s + t.right; }, 0);
+    var weight = perTopic.reduce(function (s, t) { return s + t.words; }, 0);
+    // The share right in each topic, weighted by how many of the 500 words are in it.
+    var estimate = weight ? perTopic.reduce(function (s, t) { return s + t.share * t.words; }, 0) / weight : 0;
+    var shares = perTopic.map(function (t) { return t.share; });
+    var max = Math.max.apply(null, shares), min = Math.min.apply(null, shares);
+    // Ties go to the topic with more words in it: that's where it matters most.
+    var byWords = perTopic.slice().sort(function (a, b) { return b.words - a.words; });
+    var even = max === min;
+    var missed = questions
+      .filter(function (q) { return answers[q.id] !== "right"; })
+      .sort(function (a, b) { return a.rank - b.rank || (a.id < b.id ? -1 : 1); })
+      .slice(0, 3);
+    return {
+      known: known, total: questions.length, topics: perTopic, estimate: estimate,
+      // 18 answers can't promise more than the nearest 5%.
+      percent: Math.round(estimate * 20) * 5,
+      even: even,
+      strongest: even ? null : byWords.filter(function (t) { return t.share === max; })[0],
+      gap: even ? null : byWords.filter(function (t) { return t.share === min; })[0],
+      missed: missed
+    };
+  }
+
+  function verdict(r) {
+    var f = r.total ? r.known / r.total : 0;
+    if (r.known === r.total) return "Every single one. Do you read the news for a living? Be honest.";
+    if (f >= 0.8) return "The news mostly reads back to you. A few words still slip past.";
+    if (f >= 0.55) return "Dinner-table Korean: solid. Newsroom Korean: some holes, and now you know where.";
+    if (f >= 0.3) return "You can follow the conversation. The evening news is another story, and that's the gap this app is for.";
+    return "Your kitchen-table Korean is yours. The news-anchor Korean isn't yet. The good news: it's a finite list.";
+  }
+
+  function summary(r) {
+    if (r.known === r.total) return "No gaps at all.";
+    if (r.known === 0) return "Every topic is wide open.";
+    if (r.even) return "Even across all six topics.";
+    return "Strongest: " + r.strongest.label + ". Biggest gap: " + r.gap.label + ".";
+  }
+
+  function shareText(r, url) {
+    var t = "I knew " + r.known + " of " + r.total +
+      " of the formal Korean words heritage speakers miss most. " + summary(r) + " How about you?";
+    return url ? t + " " + url : t;
+  }
+
+  return { shuffle: shuffle, score: score, verdict: verdict, summary: summary, shareText: shareText };
+})();
+if (typeof module !== "undefined") module.exports = Check;
+
+if (typeof document !== "undefined") (function () {
+  var DATA = JSON.parse(document.getElementById("check-data").textContent);
+  var $ = function (id) { return document.getElementById(id); };
+  var labels = {};
+  DATA.topics.forEach(function (t) { labels[t.key] = t.label; });
+  var order = [], at = 0, answers = {}, timer = 0, result = null, cardBlob = null;
+
+  function show(name) {
+    ["intro", "quiz", "result"].forEach(function (s) { $(s).hidden = s !== name; });
+    window.scrollTo(0, 0);
+  }
+
+  function el(tag, cls, text, lang) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    if (lang) e.lang = lang;
+    return e;
+  }
+
+  // Text with its runs of Hangul marked as Korean.
+  function withKorean(parent, text) {
+    text.split(/([\u1100-\u11ff\u3130-\u318f\uac00-\ud7af]+(?: [\u1100-\u11ff\u3130-\u318f\uac00-\ud7af]+)*)/)
+      .forEach(function (part, i) {
+        if (part) parent.appendChild(i % 2 ? el("span", null, part, "ko") : document.createTextNode(part));
+      });
+    return parent;
+  }
+
+  function start() {
+    clearTimeout(timer);
+    order = Check.shuffle(DATA.questions);
+    at = 0; answers = {}; result = null; cardBlob = null;
+    $("share-status").textContent = "";
+    show("quiz");
+    ask();
+  }
+
+  function ask() {
+    var q = order[at];
+    $("q-count").textContent = (at + 1) + " of " + order.length;
+    $("q-bar").style.width = (at / order.length * 100) + "%";
+    $("q-topic").textContent = labels[q.topic];
+    $("q-word").textContent = q.lemma;
+    var box = $("options");
+    box.replaceChildren();
+    Check.shuffle([q.answer].concat(q.distractors)).forEach(function (meaning, i) {
+      var b = el("button", "opt");
+      b.type = "button";
+      b.id = "option-" + i;
+      b.appendChild(el("span", null, meaning));
+      if (meaning === q.answer) b.dataset.answer = "1";
+      b.addEventListener("click", function () { answer(meaning === q.answer ? "right" : "wrong", b); });
+      box.appendChild(b);
+    });
+    $("idk").disabled = false;
+    $("feedback").textContent = "";
+    $("feedback").className = "feedback";
+    var card = $("q-card");
+    card.classList.remove("enter");
+    void card.offsetWidth;
+    card.classList.add("enter");
+    $("q-head").focus({ preventScroll: true });
+  }
+
+  function answer(kind, chosen) {
+    var q = order[at];
+    if (answers[q.id]) return;
+    answers[q.id] = kind;
+    Array.prototype.forEach.call($("options").children, function (b) {
+      b.disabled = true;
+      if (b.dataset.answer) {
+        b.classList.add("right");
+        b.appendChild(el("span", "icon", "✓")).setAttribute("aria-hidden", "true");
+      } else if (b === chosen) {
+        b.classList.add("wrong");
+        b.appendChild(el("span", "icon", "✗")).setAttribute("aria-hidden", "true");
+      } else {
+        b.classList.add("dim");
+      }
+    });
+    $("idk").disabled = true;
+    var fb = $("feedback");
+    if (kind === "right") { fb.textContent = "Right: " + q.answerInFull + "."; fb.className = "feedback right"; }
+    else if (kind === "wrong") { fb.textContent = "Not quite. It means “" + q.answerInFull + "”."; fb.className = "feedback wrong"; }
+    else { fb.textContent = "Now you know: “" + q.answerInFull + "”."; fb.className = "feedback"; }
+    timer = setTimeout(next, kind === "right" ? 1000 : 2200);
+  }
+
+  function next() {
+    at += 1;
+    if (at < order.length) ask(); else finish();
+  }
+
+  function finish() {
+    $("q-bar").style.width = "100%";
+    result = Check.score(DATA.questions, answers, DATA.topics);
+    $("r-known").textContent = result.known + " of " + result.total;
+    $("r-verdict").textContent = Check.verdict(result);
+    $("r-percent").textContent = result.percent + "%";
+    var bars = $("r-bars");
+    bars.replaceChildren();
+    result.topics.forEach(function (t) {
+      var li = el("li");
+      li.appendChild(el("span", "t", t.label));
+      var n = el("span", "n", t.right + " of " + t.total);
+      li.appendChild(n);
+      var bar = el("span", "bar");
+      bar.setAttribute("aria-hidden", "true");
+      var fill = el("span");
+      fill.style.width = (t.share * 100) + "%";
+      bar.appendChild(fill);
+      li.appendChild(bar);
+      bars.appendChild(li);
+    });
+    $("r-summary").textContent = Check.summary(result);
+    var missed = result.missed;
+    $("r-missed-title").textContent = ["You missed none", "The one you missed", "The two you missed", "Three you missed"][missed.length];
+    $("r-missed-none").hidden = missed.length > 0;
+    var list = $("r-missed");
+    list.replaceChildren();
+    missed.forEach(function (q) {
+      var li = el("li");
+      li.appendChild(el("span", "w", q.lemma, "ko"));
+      li.appendChild(el("p", "m", q.answerInFull));
+      li.appendChild(withKorean(el("p", "p"), q.punchline));
+      list.appendChild(li);
+    });
+    drawCard(result);
+    show("result");
+    $("r-head").focus({ preventScroll: true });
+  }
+
+  // The share card: 1200 x 630, the app's colors.
+  function drawCard(r) {
+    var c = $("card"), g = c.getContext("2d");
+    var font = '-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif';
+    var ink = "#0a0a0a", marker = "#ffe14a", signal = "#2450ff", chip = "#f0f0f0", subtle = "#5c5c5c", hair = "#e2e2e2";
+    function rect(x, y, w, h, rad, color) {
+      g.fillStyle = color;
+      g.beginPath();
+      if (g.roundRect) g.roundRect(x, y, w, h, rad); else g.rect(x, y, w, h);
+      g.fill();
+    }
+    g.textBaseline = "alphabetic";
+    g.textAlign = "left";
+    g.fillStyle = "#fff";
+    g.fillRect(0, 0, 1200, 630);
+    g.strokeStyle = hair; g.lineWidth = 2;
+    g.strokeRect(1, 1, 1198, 628);
+
+    g.font = "900 76px " + font;
+    var lead = "My Korean, ", leadW = g.measureText(lead).width, tw = g.measureText("tested").width;
+    rect(80 + leadW - 8, 104, tw + 16, 78, 0, marker);
+    g.fillStyle = ink;
+    g.fillText(lead + "tested", 80, 168);
+
+    g.fillStyle = subtle; g.font = "600 34px " + font;
+    g.fillText("I knew", 80, 262);
+    g.fillStyle = ink; g.font = "900 150px " + font;
+    var big = String(r.known);
+    g.fillText(big, 74, 402);
+    var bigW = g.measureText(big).width;
+    g.font = "900 60px " + font;
+    g.fillText(" of " + r.total, 74 + bigW, 402);
+    g.font = "600 32px " + font;
+    g.fillText("about " + r.percent + "% of all 500 words", 80, 462);
+
+    var x0 = 640, w = 480;
+    r.topics.forEach(function (t, i) {
+      var y = 232 + i * 52;
+      g.font = "600 26px " + font; g.fillStyle = ink; g.textAlign = "left";
+      g.fillText(t.label, x0, y);
+      g.fillStyle = subtle; g.textAlign = "right";
+      g.fillText(t.right + "/" + t.total, x0 + w, y);
+      rect(x0, y + 11, w, 14, 7, chip);
+      if (t.share > 0) rect(x0, y + 11, Math.max(14, w * t.share), 14, 7, signal);
+    });
+
+    g.textAlign = "left";
+    g.fillStyle = hair; g.fillRect(80, 540, 1040, 2);
+    g.fillStyle = subtle; g.font = "600 28px " + font;
+    g.fillText(DATA.address, 80, 594);
+    g.textAlign = "right"; g.fillStyle = ink; g.font = "900 28px " + font;
+    g.fillText("Korean Vocab", 1120, 594);
+
+    c.setAttribute("aria-label", "Share card: My Korean, tested. I knew " + r.known + " of " + r.total +
+      ", about " + r.percent + "% of all 500 words. " + r.topics.map(function (t) {
+        return t.label + " " + t.right + " of " + t.total; }).join(", ") + ".");
+    if (c.toBlob) c.toBlob(function (b) { cardBlob = b; }, "image/png");
+  }
+
+  function cardFile() {
+    return cardBlob && typeof File === "function"
+      ? new File([cardBlob], "my-korean-tested.png", { type: "image/png" }) : null;
+  }
+
+  function status(t) { $("share-status").textContent = t; }
+
+  function download() {
+    var href = cardBlob ? URL.createObjectURL(cardBlob) : $("card").toDataURL("image/png");
+    var a = el("a");
+    a.href = href; a.download = "my-korean-tested.png";
+    document.body.appendChild(a); a.click(); a.remove();
+    if (cardBlob) setTimeout(function () { URL.revokeObjectURL(href); }, 4000);
+  }
+
+  function copy(t) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(t).then(function () { return true; }, function () { return legacyCopy(t); });
+    }
+    return Promise.resolve(legacyCopy(t));
+  }
+
+  function legacyCopy(t) {
+    var area = el("textarea");
+    area.value = t; area.setAttribute("readonly", ""); area.className = "sr";
+    document.body.appendChild(area); area.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    area.remove();
+    return ok;
+  }
+
+  function share() {
+    if (!result) return;
+    var text = Check.shareText(result, DATA.url), file = cardFile();
+    var attempt = null;
+    if (navigator.share) {
+      if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
+        attempt = navigator.share({ files: [file], title: "My Korean, tested", text: text });
+      } else {
+        attempt = navigator.share({ title: "My Korean, tested", text: Check.shareText(result, ""), url: DATA.url });
+      }
+    }
+    if (attempt) {
+      attempt.then(function () { status(""); }, function (e) {
+        if (!e || e.name !== "AbortError") fallback(text);
+      });
+    } else {
+      fallback(text);
+    }
+  }
+
+  function fallback(text) {
+    download();
+    copy(text).then(function (ok) {
+      status(ok ? "Saved the picture and copied the text. Paste it anywhere."
+                : "Saved the picture. Here's the text to go with it: " + text);
+    });
+  }
+
+  $("start").addEventListener("click", start);
+  $("idk").addEventListener("click", function () { answer("idk", null); });
+  $("share").addEventListener("click", share);
+  $("again").addEventListener("click", start);
+})();
+</script>
+</body>
+</html>

@@ -3,50 +3,133 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Korean Vocab · Support</title>
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; img-src &#x27;self&#x27; data: blob:; style-src &#x27;unsafe-inline&#x27;; script-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<meta name="referrer" content="no-referrer">
+<title>Korean Vocab: the formal Korean heritage speakers miss</title>
+<meta name="description" content="500 formal, news and in-between Korean words for people who grew up speaking Korean at home. One short, wry story each.">
+<link rel="canonical" href="https://woniesong92.github.io/learnkorean-site/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=&#x27;http://www.w3.org/2000/svg&#x27;%20viewBox=&#x27;0%200%201024%201024&#x27;%20width=&#x27;1024&#x27;%20height=&#x27;1024&#x27;%3E%20%3Crect%20width=&#x27;1024&#x27;%20height=&#x27;1024&#x27;%20fill=&#x27;%23FFFFFF&#x27;/%3E%20%3Cpath%20d=&#x27;M226%20560%20L842%20528%20L800%20772%20L184%20804%20Z&#x27;%20fill=&#x27;%23FFE14A&#x27;/%3E%20%3Cpath%20transform=&#x27;translate(242.6%20715.4)%20scale(0.56%20-0.56)&#x27;%20fill=&#x27;%230A0A0A&#x27;%20d=&#x27;M618%20843H779V166H618ZM735%20600H896V469H735ZM66%20441H147Q252%20441%20324.5%20443.0Q397%20445%20452.0%20451.0Q507%20457%20559%20468L574%20342Q521%20330%20463.5%20323.5Q406%20317%20330.5%20314.5Q255%20312%20147%20312H66ZM66%20773H489V645H227V373H66ZM163%2047H808V-81H163ZM163%20239H325V-20H163Z&#x27;/%3E%20%3C/svg%3E">
+<meta property="og:site_name" content="Korean Vocab">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Korean Vocab: the formal Korean heritage speakers miss">
+<meta property="og:description" content="500 formal, news and in-between Korean words for people who grew up speaking Korean at home. One short, wry story each.">
+<meta property="og:url" content="https://woniesong92.github.io/learnkorean-site/">
+<meta property="og:image" content="https://woniesong92.github.io/learnkorean-site/stories/img/ep-life-001.png">
+<meta property="og:image:width" content="720">
+<meta property="og:image:height" content="440">
+<meta property="og:image:alt" content="An office building cut open to show its elevator; your aunt, a tiny figure, rides the car near the top floor, a big yellow arrow points upward beside it, and your cousin on the ground cheers with both arms raised.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Korean Vocab: the formal Korean heritage speakers miss">
+<meta name="twitter:description" content="500 formal, news and in-between Korean words for people who grew up speaking Korean at home. One short, wry story each.">
+<meta name="twitter:image" content="https://woniesong92.github.io/learnkorean-site/stories/img/ep-life-001.png">
+<meta name="twitter:image:alt" content="An office building cut open to show its elevator; your aunt, a tiny figure, rides the car near the top floor, a big yellow arrow points upward beside it, and your cousin on the ground cheers with both arms raised.">
 <style>
-  body { font: 17px/1.6 -apple-system, system-ui, sans-serif; max-width: 640px; margin: 0 auto; padding: 32px 20px; color: #0a0a0a; background: #fff; }
-  h1 { font-size: 30px; margin: 0 0 8px; }
-  h2 { font-size: 19px; margin: 28px 0 4px; }
-  mark { background: #ffe14a; padding: 0 3px; }
+:root {
+  --ink: #0a0a0a; --marker: #ffe14a; --signal: #2450ff; --signal-dark: #1637c9; --miss: #d92d20;
+  --chip: #f0f0f0; --subtle: #5c5c5c; --hair: #e2e2e2;
+  --sans: -apple-system, BlinkMacSystemFont, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", sans-serif;
+  --serif: ui-serif, "New York", Georgia, "Times New Roman", serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; font: 17px/1.6 var(--sans); color: var(--ink); background: #fff; }
+.wrap { max-width: 42rem; margin: 0 auto; padding: 0 max(1.25rem, env(safe-area-inset-right)) 2.5rem max(1.25rem, env(safe-area-inset-left)); }
+.wide .wrap { max-width: 64rem; }
+a { color: var(--signal); text-underline-offset: .15em; }
+a:hover { color: var(--signal-dark); }
+:focus-visible { outline: 3px solid var(--signal); outline-offset: 3px; border-radius: 4px; }
+mark { background: var(--marker); color: var(--ink); padding: 0 .15em; }
+[lang="ko"] { word-break: keep-all; }
+h1, h2, h3 { line-height: 1.2; text-wrap: balance; }
+h2 { font-size: 1.35rem; font-weight: 900; margin: 2.5rem 0 .5rem; }
+.skip { position: absolute; left: -999px; top: .5rem; background: #fff; padding: .5rem .75rem; z-index: 1; }
+.skip:focus { left: .5rem; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem 1rem; padding: 1rem 0; margin-bottom: 1.5rem; border-bottom: 1px solid var(--hair); }
+.brand { font-weight: 900; font-size: 1.1rem; color: var(--ink); text-decoration: none; }
+.brand:hover { color: var(--ink); }
+.top nav { display: flex; gap: 1.1rem; font-weight: 600; font-size: .95rem; }
+.top nav a { color: var(--ink); text-decoration: none; padding: .35rem 0; }
+.top nav a:hover, .top nav a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; }
+.kicker { margin: 0 0 .4rem; font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--subtle); }
+.lead { font-size: 1.15rem; }
+.note { color: var(--subtle); font-size: .95rem; }
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 3.2rem; padding: .75rem 1.4rem; border: 0; border-radius: 16px; background: var(--signal); color: #fff; font: 700 1.05rem/1.3 var(--sans); text-align: center; text-decoration: none; cursor: pointer; }
+.button:hover { background: var(--signal-dark); color: #fff; }
+.button.plain { background: #fff; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
+.button.plain:hover { background: var(--chip); color: var(--ink); }
+.button:active { transform: scale(.97); }
+.soon { display: inline-block; margin: 0; padding: .7rem 1.2rem; border-radius: 16px; background: var(--chip); font-weight: 700; }
+.cta { margin: 2.5rem 0 0; padding: 1.4rem 1.25rem; border: 2px solid var(--ink); border-radius: 20px; }
+.cta h2 { margin: 0 0 .9rem; font-size: 1.25rem; }
+.cta p { margin: .9rem 0 0; }
+.cta .soon { margin: 0; }
+.grid { list-style: none; margin: 1.25rem 0; padding: 0; display: grid; gap: 1.5rem 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9rem), 1fr)); }
+.tile { display: block; color: var(--ink); text-decoration: none; }
+.tile:hover { color: var(--ink); }
+.tile img { display: block; width: 100%; height: auto; border: 1px solid var(--hair); border-radius: 12px; background: #fff; }
+.tile .w { display: inline-block; margin-top: .55rem; padding: 0 .2em; background: var(--marker); font-size: 1.3rem; font-weight: 900; line-height: 1.35; }
+.tile .g { display: block; margin-top: .2rem; color: var(--subtle); font-size: .92rem; line-height: 1.35; }
+.tile:hover .w { text-decoration: underline; text-decoration-thickness: 2px; }
+footer.site { margin-top: 3.5rem; padding-top: 1rem; border-top: 1px solid var(--hair); color: var(--subtle); font-size: .9rem; display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+footer.site a { color: var(--subtle); }
+@media (min-width: 40rem) { body { font-size: 18px; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .button:active { transform: none; }
+}
+
+.hero h1 { margin: .25rem 0 .75rem; font-size: clamp(2.2rem, 9vw, 3.2rem); font-weight: 900; }
+.checkcard { margin: 2rem 0; padding: 1.5rem 1.25rem; border-radius: 20px; background: var(--marker); }
+.checkcard h2 { margin: 0 0 .4rem; font-size: clamp(1.5rem, 6vw, 2rem); }
+.checkcard p { margin: 0 0 1.1rem; }
+.all { font-weight: 600; }
 </style>
 </head>
-<body>
-<h1>Korean <mark>Vocab</mark> support</h1>
-<p>500 formal, news and in-between Korean words that heritage speakers most often miss. One short story each. Burn them all.</p>
-
-<h2>Contact</h2>
-<p>Email <a href="mailto:howon92@gmail.com">howon92@gmail.com</a>. Korean Vocab is made by Honeyjam Studios LLC.</p>
-
-<h2>How does a word "burn"?</h2>
-<p>Tap <b>Got it</b> after reading a word's story and it joins your reviews: a meaning question the next day, again a few days later, then a fill-in-the-blank about 11 days in. Get the fill-in-the-blank right and the word burns off your list.</p>
-
-<h2>Why are there fewer new stories today?</h2>
-<p>When reviews pile up (after a few days away, or a run of misses), the app holds back some new stories until you've caught up, so the pile can't grow forever. Your finish date moves to match.</p>
-
-<h2>I already know a word</h2>
-<p>Tap <b>I knew it already</b> on its story. It asks one quick question about the word, right there: get it right and the word burns on the spot. Miss it and the word joins your reviews from tomorrow.</p>
-<p>To clear many at once, open <b>Words</b> and tap <b>Burn words you already know</b>: one question per word, the likeliest first, for as long as you like.</p>
-
-<h2>How does the app know what I know?</h2>
-<p>It starts with a 10-word check, then learns from everything you do: your answers, the stories you read, the words you say you know. The more you use it, the better its picture of you gets. It uses that picture to:</p>
-<ul>
-<li>give you more stories from your weakest topic, and save words you probably know for last;</li>
-<li>ask a few words a day it thinks you already know ("we think you know" in your review). Get one right and it burns in seconds, without a story;</li>
-<li>show you, in <b>Progress</b>, what it knows about you by topic and what it has noticed.</li>
+<body class="wide">
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="top">
+<a class="brand" href="./">Korean <mark>Vocab</mark></a>
+<nav aria-label="Site"><a href="./stories/">Stories</a> <a href="./check/">The 2-minute check</a></nav>
+</header>
+<main id="main">
+<section class="hero">
+<h1>Korean for the news, the office and <mark>the in-laws</mark></h1>
+<p class="lead">Korean Vocab is an iPhone app for heritage speakers: you speak Korean at home and read Hangul, but some words just never came up at dinner. It teaches the 500 formal, news and in-between words you're most likely missing, each with a one-minute story and an ink drawing, and brings every word back until it's yours.</p>
+<p class="soon">Coming soon to the App Store</p>
+</section>
+<section class="checkcard" aria-labelledby="check-title">
+<h2 id="check-title">How good is your Korean, really?</h2>
+<p>18 words, six topics, about two minutes. No sign-up, and nothing leaves your browser.</p>
+<a class="button" href="check/">Take the 2-minute check</a>
+</section>
+<section aria-labelledby="stories-title">
+<h2 id="stories-title">Free stories</h2>
+<p>50 of the 500, free to read and pass on.</p>
+<ul class="grid">
+<li><a class="tile" href="stories/life-001.html"><img src="stories/img/ep-life-001.png" alt="" width="720" height="440" loading="lazy" decoding="async"><span class="w" lang="ko">승진</span><span class="g">promotion (at work)</span></a></li>
+<li><a class="tile" href="stories/emo2-002.html"><img src="stories/img/ep-emo2-002.png" alt="" width="720" height="440" loading="lazy" decoding="async"><span class="w" lang="ko">서운하다</span><span class="g">sad, disappointed (at a loss or slight)</span></a></li>
+<li><a class="tile" href="stories/w-yesanan.html"><img src="stories/img/ep-w-yesanan.png" alt="" width="720" height="440" loading="lazy" decoding="async"><span class="w" lang="ko">예산안</span><span class="g">budget proposal; budget bill</span></a></li>
+<li><a class="tile" href="stories/pol2-023.html"><img src="stories/img/ep-pol2-023.png" alt="" width="720" height="440" loading="lazy" decoding="async"><span class="w" lang="ko">야당</span><span class="g">opposition party</span></a></li>
+<li><a class="tile" href="stories/sci-004.html"><img src="stories/img/ep-sci-004.png" alt="" width="720" height="440" loading="lazy" decoding="async"><span class="w" lang="ko">처방</span><span class="g">prescription; prescribing medicine</span></a></li>
+<li><a class="tile" href="stories/cul-019.html"><img src="stories/img/ep-cul-019.png" alt="" width="720" height="440" loading="lazy" decoding="async"><span class="w" lang="ko">모호하다</span><span class="g">vague; ambiguous</span></a></li>
+<li><a class="tile" href="stories/life-011.html"><img src="stories/img/ep-life-011.png" alt="" width="720" height="440" loading="lazy" decoding="async"><span class="w" lang="ko">해고</span><span class="g">dismissal; firing</span></a></li>
+<li><a class="tile" href="stories/w-daepok.html"><img src="stories/img/ep-w-daepok.png" alt="" width="720" height="440" loading="lazy" decoding="async"><span class="w" lang="ko">대폭</span><span class="g">drastically; substantially</span></a></li>
+<li><a class="tile" href="stories/pol2-026.html"><img src="stories/img/ep-pol2-026.png" alt="" width="720" height="440" loading="lazy" decoding="async"><span class="w" lang="ko">공약</span><span class="g">campaign pledge</span></a></li>
+<li><a class="tile" href="stories/sci-014.html"><img src="stories/img/ep-sci-014.png" alt="" width="720" height="440" loading="lazy" decoding="async"><span class="w" lang="ko">검증</span><span class="g">verification; testing for validity</span></a></li>
+<li><a class="tile" href="stories/life-012.html"><img src="stories/img/ep-life-012.png" alt="" width="720" height="440" loading="lazy" decoding="async"><span class="w" lang="ko">정규직</span><span class="g">permanent (full-time) position</span></a></li>
+<li><a class="tile" href="stories/emo2-006.html"><img src="stories/img/ep-emo2-006.png" alt="" width="720" height="440" loading="lazy" decoding="async"><span class="w" lang="ko">허무하다</span><span class="g">futile, empty; all for nothing</span></a></li>
 </ul>
-<p>All of this happens on your iPhone. Nothing is sent anywhere.</p>
+<p class="all"><a href="stories/">All 50 free stories</a></p>
+</section>
+</main>
+<footer class="site">
+<a href="./support.html">Support</a>
+<a href="./privacy.html">Privacy</a>
+<span>No tracking, no cookies. Made by Honeyjam Studios LLC.</span>
+</footer>
+</div>
 
-<h2>What are weak spots?</h2>
-<p>Words you've missed twice, pairs of words you keep mixing up, and using words in sentences if that lags behind knowing what they mean. They show on Today and in Progress, and <b>Practice</b> drills just those. Practice never burns a word, so it can't rush the spacing that makes words stick.</p>
-
-<h2>The reminder</h2>
-<p>Turn it on or change the time in Settings. It's skipped on days you've already done your words. If it doesn't arrive, check that notifications are allowed for Korean Vocab in iOS Settings.</p>
-
-<h2>Moving to a new iPhone</h2>
-<p>Progress is saved on your iPhone and moves with an iCloud or computer backup. There's no account or sync.</p>
-
-<h2>Privacy</h2>
-<p>Nothing is collected. See the <a href="privacy.html">privacy policy</a>.</p>
 </body>
 </html>
